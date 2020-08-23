@@ -21,7 +21,7 @@ The Apulis platform is designed to provide an end-to-end AI solution to users fr
 
 **FAQ & KnownIssues**
 
-* [PAUSE JOB](atlas_ubuntu_issues_list.md)
+* [PAUSE JOB](https://github.com/apulis/apulis_platform/blob/doc/docs/KnownIssues/atlas_ubuntu_issues_list.md)
 
 ---
 CREATEDDATE：2020-07
